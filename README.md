@@ -170,6 +170,15 @@ This repo uses [jSquash](https://github.com/jamsinclair/jSquash), which is MozJP
 - You have a lot of traffic. Every image goes through the function, also stored ones. Put a CDN in front, or use a service made for images.
 - You know the sizes in advance and make the images yourself. Resize them once in your build.
 
+## Related examples
+
+- [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share): share files by a link with an expiry and a download limit
+- [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api): turn JSON into a stored PDF with an expiring link
+- [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api): take pictures of web pages you allow
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT. The codecs come from npm under their own licenses.
