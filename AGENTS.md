@@ -27,7 +27,7 @@ An image resizer in one Catalyst Advanced I/O function (Node.js, stack `node24`)
 - `putObject` refuses with 409 when the name is taken, unless you pass `overwrite: 'true'`. Do not use that as a lock.
 - `getObject` with `range: '0-0'` fails with 416 for an empty object. `state()` in `lib/catalyst.js` uses that.
 - `putObject` gets the body as a stream. A Buffer would stay in memory with the open connection.
-- Several requests can run in one function instance at the same time and share its memory. 512 MB is the most.
+- Several requests can run in one function instance at the same time and share its memory. 512 MB is the most by default.
 - `getObject` returns a stream and fails with `statusCode` 404 when there is no object.
 - SDK errors are often plain objects. Log only `code`, `statusCode` and `message`: other fields can hold request headers with tokens.
 - `catalyst deploy` uploads `node_modules` as it is on this machine. Do not add packages with native code or install scripts.
