@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "image_resizer",
+    "stack": "node24",
+    "type": "advancedio",
+    "memory": 512,
+    "env_variables": {
+      "IMAGE_API_KEY": "replace-with-a-long-random-value",
+      "STRATUS_BUCKET": "replace-with-your-bucket-name",
+      "MALLOC_MMAP_THRESHOLD_": "65536"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

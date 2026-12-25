@@ -1,0 +1,11 @@
+{
+  "name": "catalyst-image-resizer",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/image_resizer",
+    "test": "node --test test/*.test.js"
+  }
+}

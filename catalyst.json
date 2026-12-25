@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["image_resizer"],
+    "ignore": [],
+    "source": "functions"
+  }
+}
