@@ -124,7 +124,7 @@ The size is the longest side. An image that is already smaller keeps its size. T
 | Pixels | 16 million. 12.3 million for progressive JPEGs and lossless WebP, 8 million for PNGs with 16 bits per colour | A file of a few KB can describe a picture that needs gigabytes. The size is read from the header first. The lower limits are for kinds that need more memory |
 | Longest side | 16,000 | The same |
 | JPEG scans | 50 | Each one passes over the whole picture again |
-| Time | 15 seconds per picture | The process is stopped. An [Advanced I/O function has 30 seconds](https://docs.catalyst.zoho.com/en/faq/serverless/functions-exec-limit/) in all |
+| Time | 15 seconds per picture | The process is stopped. An [Advanced I/O function has 30 seconds by default](https://docs.catalyst.zoho.com/en/faq/serverless/functions-exec-limit/) in all |
 | Copies per image | 12 | 4 sizes and 3 formats, so nobody can fill your bucket with made-up sizes |
 
 These are this repo's own choices, in `lib/settings.js`. Measured on 25 December 2026 in the Development environment, the largest pictures brought the memory in use to 345 of 484 MB. Measure again before you raise a limit.
@@ -169,6 +169,10 @@ This repo uses [jSquash](https://github.com/jamsinclair/jSquash), which is MozJP
 - You need cropping, watermarks, animation or any size on demand.
 - You have a lot of traffic. Every image goes through the function, also stored ones. Put a CDN in front, or use a service made for images.
 - You know the sizes in advance and make the images yourself. Resize them once in your build.
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 

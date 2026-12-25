@@ -46,3 +46,7 @@ An image resizer in one Catalyst Advanced I/O function (Node.js, stack `node24`)
 - Loading an image is open to everyone. Do not store private images without adding sign-in.
 - No lock is needed for the copies. For anything that must happen once, use an insert into a unique column. A conditional UPDATE is not a lock.
 - Do not commit `catalyst-config.json`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
